@@ -35,7 +35,7 @@ gcc -std=c11 -Wall -Wextra -Wpedantic -Werror src/*.c -o ev_privacy
 - `src/algorithms.h`, `src/bfs.c`, `src/dfs.c`, `src/dijkstra.c`: graph algorithms
 - `src/privacy.[ch]`: data-mask/recipient permission validation
 - `src/queue.[ch]`, `src/stack.[ch]`: supporting C data structures
-- `tests/`: independently compiled tests and regression runner
+- `tests/`: independently compiled tests and regression runner, exploring edge cases such as disconnected destinations, alternative routes, invalid vertices,  invalid data categories, and malformed privacy paths
 
 ## Graph interpretation
 
